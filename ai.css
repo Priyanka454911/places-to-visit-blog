@@ -1,0 +1,235 @@
+body {
+    font-family: sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #000;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.head {
+    background-color: #aaebe7;
+    height: auto;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.logo {
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    transition: 0.4s;
+}
+
+#new:hover {
+    border-color: #000;
+    border-width: 3.5px;
+    border-style: solid;
+    box-shadow: #333 3px 3px 3px 3px;
+}
+
+.domain {
+    font-family: cursive;
+    font-size: 32px;
+    color: #3b2600;
+    text-shadow: #7a6c5b 1.5px 1.5px 1.5px;
+    flex: 1;
+    margin-left: 20px;
+    min-width: 180px;
+}
+
+.search {
+    height: 40px;
+    width: 250px;
+    border-radius: 25px;
+    border: none;
+    font-size: 1rem;
+    padding: 0 10px;
+    transition: 0.7s;
+}
+
+.search:hover {
+    color: white;
+    background-color: #000;
+}
+
+.signin {
+    height: 40px;
+    width: 90px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    background-color: #fff07b;
+    color: #000;
+    transition: 0.7s;
+    font-weight: bold;
+    margin-left: 10px;
+    border: none;
+}
+
+.signin:hover {
+    box-shadow: #7a6c5b 2px 2px 2px;
+    background-color: #000;
+    color: #fff07b;
+}
+
+/* Title and Introduction */
+.title {
+    font-size: 2rem;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+#line1 {
+    background-color: antiquewhite;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 160px;
+}
+
+.firstpic {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+    margin: 30px 0;
+}
+
+/* Section Layout */
+#cover {
+    width: 90%;
+    margin: auto;
+    padding: 10px;
+}
+
+#sidepics {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+    margin: 10px auto;
+    display: block;
+    position: static;
+}
+
+.pt1 {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.about, .faqs {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.feedback {
+    width: 100%;
+    max-width: 600px;
+    height: 150px;
+    border-radius: 25px;
+    font-size: 1rem;
+    padding: 10px;
+    resize: none;
+    box-shadow: #7a6c5b 1.5px 1.5px 1.5px;
+}
+
+.feedback:hover {
+    box-shadow: #7a6c5b 2px 2px 2px;
+}
+
+.comment {
+    font-family: cursive;
+    text-decoration: underline;
+    margin-top: 20px;
+}
+
+.post {
+    height: 40px;
+    width: 100px;
+    background-color: #ffffff;
+    color: black;
+    font-size: 15px;
+    box-shadow: #7a6c5b 1.5px 1.5px 1.5px;
+    cursor: pointer;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+}
+
+.post:hover {
+    box-shadow: #7a6c5b 2px 2px 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f2f2f2;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+/* FAQs */
+#details {
+    list-style: none;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Responsive Media Query */
+@media screen and (max-width: 768px) {
+    .head {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+    }
+
+    .domain {
+        font-size: 1.5rem;
+        margin-top: 10px;
+    }
+
+    .search {
+        width: 100%;
+        max-width: 90%;
+        margin-top: 10px;
+    }
+
+    .signin {
+        margin: 10px 0;
+        align-self: flex-end;
+    }
+
+    #cover, .faqs, .about {
+        width: 95%;
+    }
+
+    .firstpic, #sidepics {
+        height: auto;
+        max-height: 300px;
+        object-fit: cover;
+    }
+
+    .feedback {
+        width: 100%;
+    }
+}
